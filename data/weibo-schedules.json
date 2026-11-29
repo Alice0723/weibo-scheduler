@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-11-28T18:17:13.738Z",
-  "updatedAtTs": 1795889833738,
+  "updatedAt": "2026-11-29T18:44:55.844Z",
+  "updatedAtTs": 1795977895844,
   "count": 1,
-  "rawUpdatedAt": "2026-11-28T18:17:08.284Z",
+  "rawUpdatedAt": "2026-11-29T18:44:51.189Z",
   "failedBatches": 0,
   "items": [
     {
-      "date": "2026-11-29",
+      "date": "2026-12-02",
       "endDate": "",
-      "name": "汪苏泷明日世界巡回演唱会 杭州站",
+      "name": "明日世界巡回演唱会 杭州站",
       "type": "concert",
       "location": "",
       "songs": [],
       "confidence": 0.9,
-      "reason": "微博发布于2026-11-28，内容提到'明日世界巡回演唱会 杭州第二面'，确定日期为发布次日。",
-      "sourceUrl": "https://m.weibo.cn/detail/RtxxcB2i5",
+      "reason": "原文提到 '明日世界' 杭州站，且发布时间为 2026-11-29，根据发布时间推断日期为 2026-12-02。",
+      "sourceUrl": "https://m.weibo.cn/detail/RtFSzBErd",
       "sourceName": "汪苏泷Studio",
-      "sourcePubTs": 1795887608000,
-      "extractedAt": 1795889833738
+      "sourcePubTs": 1795964086000,
+      "extractedAt": 1795977895844
     }
   ]
 }
