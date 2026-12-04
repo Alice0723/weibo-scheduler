@@ -1,23 +1,51 @@
 {
-  "updatedAt": "2026-12-03T12:41:06.541Z",
-  "updatedAtTs": 1796301666541,
-  "count": 3,
-  "rawUpdatedAt": "2026-12-03T12:40:51.211Z",
+  "updatedAt": "2026-12-04T19:12:43.247Z",
+  "updatedAtTs": 1796411563247,
+  "count": 7,
+  "rawUpdatedAt": "2026-12-04T19:12:16.754Z",
   "failedBatches": 0,
   "items": [
     {
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "endDate": "",
-      "name": "汪苏泷明日世界巡回演唱会 深圳站 预售票开启",
-      "type": "ticket",
-      "location": "深圳大运中心体育场",
+      "name": "汪苏泷明日世界巡回演唱会 杭州站",
+      "type": "concert",
+      "location": "",
       "songs": [],
       "confidence": 1,
-      "reason": "微博原文明确提到12月4日13:00将开启预售",
-      "sourceUrl": "https://m.weibo.cn/detail/RudiOwgke",
+      "reason": "微博发布于 2026-12-04，内容提到 '汪苏泷明日世界巡回演唱会 杭州站'，日期为 '明日'，即 2026-12-05。",
+      "sourceUrl": "https://m.weibo.cn/detail/RuslFuEE0",
       "sourceName": "汪苏泷Studio",
-      "sourcePubTs": 1796270403000,
-      "extractedAt": 1796301666533
+      "sourcePubTs": 1796408297000,
+      "extractedAt": 1796411563242
+    },
+    {
+      "date": "2026-12-11",
+      "endDate": "",
+      "name": "汪苏泷明日世界巡回演唱会 杭州站",
+      "type": "concert",
+      "location": "",
+      "songs": [],
+      "confidence": 1,
+      "reason": "微博发布于 2026-12-04，内容提到 '汪苏泷明日世界巡回演唱会 杭州站'，日期为 '一周后'，即 2026-12-11。",
+      "sourceUrl": "https://m.weibo.cn/detail/RuslFuEE0",
+      "sourceName": "汪苏泷Studio",
+      "sourcePubTs": 1796408297000,
+      "extractedAt": 1796411563242
+    },
+    {
+      "date": "2026-12-12",
+      "endDate": "",
+      "name": "汪苏泷明日世界巡回演唱会 杭州站",
+      "type": "concert",
+      "location": "",
+      "songs": [],
+      "confidence": 1,
+      "reason": "微博发布于 2026-12-04，内容提到 '汪苏泷明日世界巡回演唱会 杭州站'，日期为 '明天'，即 2026-12-12。",
+      "sourceUrl": "https://m.weibo.cn/detail/RuslFuEE0",
+      "sourceName": "汪苏泷Studio",
+      "sourcePubTs": 1796408297000,
+      "extractedAt": 1796411563242
     },
     {
       "date": "2026-12-25",
@@ -27,11 +55,25 @@
       "location": "深圳大运中心体育场",
       "songs": [],
       "confidence": 1,
-      "reason": "微博原文明确提到演出日期为2026年12月25日至27日",
-      "sourceUrl": "https://m.weibo.cn/detail/RudHLAfXU",
+      "reason": "微博发布于 2026-12-04，内容提到 '汪苏泷明日世界巡回演唱会 深圳站'，日期为 '2026年12月25-27日'。",
+      "sourceUrl": "https://m.weibo.cn/detail/RuslFuEE0",
       "sourceName": "汪苏泷Studio",
-      "sourcePubTs": 1796274092000,
-      "extractedAt": 1796301666533
+      "sourcePubTs": 1796408297000,
+      "extractedAt": 1796411563242
+    },
+    {
+      "date": "2026-12-25",
+      "endDate": "2026-12-27",
+      "name": "汪苏泷明日世界巡回演唱会 深圳站 门票预售",
+      "type": "ticket",
+      "location": "",
+      "songs": [],
+      "confidence": 1,
+      "reason": "微博发布于 2026-12-04，内容提到 '汪苏泷明日世界巡回演唱会 深圳站' 门票预售，日期为 '2026年12月25-27日'。",
+      "sourceUrl": "https://m.weibo.cn/detail/RuslFuEE0",
+      "sourceName": "汪苏泷Studio",
+      "sourcePubTs": 1796408297000,
+      "extractedAt": 1796411563242
     },
     {
       "date": "2026-12-31",
@@ -41,11 +83,25 @@
       "location": "深圳大运中心体育场",
       "songs": [],
       "confidence": 1,
-      "reason": "微博原文明确提到演出日期为2026年12月31日至2027年1月2日",
-      "sourceUrl": "https://m.weibo.cn/detail/RudHLAfXU",
+      "reason": "微博发布于 2026-12-04，内容提到 '汪苏泷明日世界巡回演唱会 深圳站'，日期为 '2026年12月31日-2027年1月2日'。",
+      "sourceUrl": "https://m.weibo.cn/detail/RuslFuEE0",
       "sourceName": "汪苏泷Studio",
-      "sourcePubTs": 1796274092000,
-      "extractedAt": 1796301666533
+      "sourcePubTs": 1796408297000,
+      "extractedAt": 1796411563242
+    },
+    {
+      "date": "2026-12-31",
+      "endDate": "2027-01-02",
+      "name": "汪苏泷明日世界巡回演唱会 深圳站 门票预售",
+      "type": "ticket",
+      "location": "",
+      "songs": [],
+      "confidence": 1,
+      "reason": "微博发布于 2026-12-04，内容提到 '汪苏泷明日世界巡回演唱会 深圳站' 门票预售，日期为 '2026年12月31日-2027年1月2日'。",
+      "sourceUrl": "https://m.weibo.cn/detail/RuslFuEE0",
+      "sourceName": "汪苏泷Studio",
+      "sourcePubTs": 1796408297000,
+      "extractedAt": 1796411563242
     }
   ]
 }
