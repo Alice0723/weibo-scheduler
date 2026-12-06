@@ -1,23 +1,8 @@
 {
-  "updatedAt": "2026-12-05T18:49:22.399Z",
-  "updatedAtTs": 1796496562399,
-  "count": 1,
-  "rawUpdatedAt": "2026-12-05T18:49:18.092Z",
+  "updatedAt": "2026-12-06T18:45:32.207Z",
+  "updatedAtTs": 1796582732208,
+  "count": 0,
+  "rawUpdatedAt": "2026-12-06T18:45:27.847Z",
   "failedBatches": 0,
-  "items": [
-    {
-      "date": "2026-12-06",
-      "endDate": "",
-      "name": "明日世界巡回演唱会 杭州站",
-      "type": "concert",
-      "location": "杭州",
-      "songs": [],
-      "confidence": 1,
-      "reason": "微博发布时间 2026-12-05，内容提及 '明日世界巡回演唱会' 和 '明天依然见'，确定日期为发布次日。",
-      "sourceUrl": "https://m.weibo.cn/detail/RuBKVvWyk",
-      "sourceName": "汪苏泷Studio",
-      "sourcePubTs": 1796494514000,
-      "extractedAt": 1796496562399
-    }
-  ]
+  "items": []
 }
