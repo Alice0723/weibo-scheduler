@@ -1,8 +1,23 @@
 {
-  "updatedAt": "2026-12-08T21:58:04.178Z",
-  "updatedAtTs": 1796767084178,
-  "count": 0,
-  "rawUpdatedAt": "2026-12-08T21:57:58.259Z",
+  "updatedAt": "2026-12-10T00:58:09.598Z",
+  "updatedAtTs": 1796864289598,
+  "count": 1,
+  "rawUpdatedAt": "2026-12-10T00:57:35.940Z",
   "failedBatches": 0,
-  "items": []
+  "items": [
+    {
+      "date": "2026-12-25",
+      "endDate": "2027-01-02",
+      "name": "#汪苏泷明日世界巡回演唱会# 深圳站",
+      "type": "concert",
+      "location": "深圳大运中心体育场",
+      "songs": [],
+      "confidence": 1,
+      "reason": "原文明确给出了日期和地点信息。",
+      "sourceUrl": "https://m.weibo.cn/detail/RuQcdlS0l",
+      "sourceName": "汪苏泷Studio",
+      "sourcePubTs": 1796626855000,
+      "extractedAt": 1796864289598
+    }
+  ]
 }
