@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-15T07:44:26.310Z",
-  "updatedAtTs": 1797320666311,
+  "updatedAt": "2026-12-16T04:47:03.843Z",
+  "updatedAtTs": 1797396423843,
   "count": 1,
-  "rawUpdatedAt": "2026-12-15T07:44:21.446Z",
+  "rawUpdatedAt": "2026-12-16T04:46:58.359Z",
   "failedBatches": 0,
   "items": [
     {
@@ -17,7 +17,7 @@
       "sourceUrl": "https://m.weibo.cn/detail/Rvhiq81Q7",
       "sourceName": "汪苏泷Studio",
       "sourcePubTs": 1796875221000,
-      "extractedAt": 1797320666310
+      "extractedAt": 1797396423843
     }
   ]
 }
