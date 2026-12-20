@@ -1,23 +1,51 @@
 {
-  "updatedAt": "2026-12-19T15:29:34.927Z",
-  "updatedAtTs": 1797694174927,
-  "count": 1,
-  "rawUpdatedAt": "2026-12-19T15:29:31.890Z",
+  "updatedAt": "2026-12-20T15:43:15.292Z",
+  "updatedAtTs": 1797781395292,
+  "count": 3,
+  "rawUpdatedAt": "2026-12-20T15:43:02.941Z",
   "failedBatches": 0,
   "items": [
     {
+      "date": "2026-12-21",
+      "endDate": "",
+      "name": "深圳站快闪活动",
+      "type": "flash",
+      "location": "深圳",
+      "songs": [],
+      "confidence": 0.9,
+      "reason": "原文提到 'SHENZHEN・COMING SOON'，即深圳站快闪活动即将到来。",
+      "sourceUrl": "https://m.weibo.cn/detail/RwOmfn5JY",
+      "sourceName": "汪苏泷Studio",
+      "sourcePubTs": 1797746445000,
+      "extractedAt": 1797781395287
+    },
+    {
+      "date": "2026-12-21",
+      "endDate": "",
+      "name": "厦门站演唱会预售",
+      "type": "ticket",
+      "location": "厦门奥体中心白鹭体育场",
+      "songs": [],
+      "confidence": 0.9,
+      "reason": "原文提到 '预售时间正式公布'，即厦门站的演唱会门票开始预售。",
+      "sourceUrl": "https://m.weibo.cn/detail/RwNXWoJ7e",
+      "sourceName": "汪苏泷Studio",
+      "sourcePubTs": 1797742852000,
+      "extractedAt": 1797781395287
+    },
+    {
       "date": "2027-01-22",
       "endDate": "2027-01-24",
-      "name": "汪苏泷明日世界巡回演唱会厦门站",
+      "name": "厦门站演唱会",
       "type": "concert",
-      "location": "厦门",
+      "location": "厦门奥体中心白鹭体育场",
       "songs": [],
-      "confidence": 1,
-      "reason": "微博原文明确提到日期为2027年1月22日至24日，且为演唱会活动。",
+      "confidence": 0.9,
+      "reason": "原文明确提到 '2027/01/22-01/24，厦门见三面！'，即厦门站的演唱会时间。",
       "sourceUrl": "https://m.weibo.cn/detail/RwkTv7vtp",
       "sourceName": "汪苏泷Studio",
       "sourcePubTs": 1797476416000,
-      "extractedAt": 1797694174927
+      "extractedAt": 1797781395287
     }
   ]
 }
