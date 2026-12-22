@@ -1,24 +1,10 @@
 {
-  "updatedAt": "2026-12-21T19:51:05.972Z",
-  "updatedAtTs": 1797882665972,
-  "count": 4,
-  "rawUpdatedAt": "2026-12-21T19:50:58.930Z",
+  "updatedAt": "2026-12-22T17:35:46.067Z",
+  "updatedAtTs": 1797960946067,
+  "count": 1,
+  "rawUpdatedAt": "2026-12-22T17:35:43.132Z",
   "failedBatches": 0,
   "items": [
-    {
-      "date": "2026-12-24",
-      "endDate": "2027-01-06",
-      "name": "抱抱素龙的秘密花园",
-      "type": "concert",
-      "location": "深圳福田星河COCO Park",
-      "songs": [],
-      "confidence": 0.9,
-      "reason": "原文明确提到‘活动日期：2026.12.24-2027.1.6’。",
-      "sourceUrl": "https://m.weibo.cn/detail/RwYaNiot8",
-      "sourceName": "汪苏泷Studio",
-      "sourcePubTs": 1797836400000,
-      "extractedAt": 1797882665966
-    },
     {
       "date": "2026-12-31",
       "endDate": "",
@@ -27,39 +13,11 @@
       "location": "",
       "songs": [],
       "confidence": 0.9,
-      "reason": "原文明确提到‘12月31日跨年限定玩法来袭’。",
+      "reason": "原文明确提到 '12月31日'",
       "sourceUrl": "https://m.weibo.cn/detail/Rx0l31sgr",
       "sourceName": "汪苏泷Studio",
       "sourcePubTs": 1797856245000,
-      "extractedAt": 1797882665966
-    },
-    {
-      "date": "2026-12-31",
-      "endDate": "",
-      "name": "明日世界巡回演唱会厦门收官站",
-      "type": "concert",
-      "location": "厦门奥体中心白鹭体育场",
-      "songs": [],
-      "confidence": 0.9,
-      "reason": "原文明确提到‘演出地点 厦门奥体中心白鹭体育场’和‘12月31日’。",
-      "sourceUrl": "https://m.weibo.cn/detail/RwOmfn5JY",
-      "sourceName": "汪苏泷Studio",
-      "sourcePubTs": 1797746445000,
-      "extractedAt": 1797882665966
-    },
-    {
-      "date": "2027-01-22",
-      "endDate": "2027-01-24",
-      "name": "明日世界巡回演唱会厦门站",
-      "type": "concert",
-      "location": "",
-      "songs": [],
-      "confidence": 0.9,
-      "reason": "原文明确提到‘2027/01/22-01/24 厦门·明日世界’。",
-      "sourceUrl": "https://m.weibo.cn/detail/RwNXWoJ7e",
-      "sourceName": "汪苏泷Studio",
-      "sourcePubTs": 1797742852000,
-      "extractedAt": 1797882665966
+      "extractedAt": 1797960946066
     }
   ]
 }
