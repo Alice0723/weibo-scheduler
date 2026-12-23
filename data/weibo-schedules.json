@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-22T17:35:46.067Z",
-  "updatedAtTs": 1797960946067,
+  "updatedAt": "2026-12-23T17:25:16.250Z",
+  "updatedAtTs": 1798046716251,
   "count": 1,
-  "rawUpdatedAt": "2026-12-22T17:35:43.132Z",
+  "rawUpdatedAt": "2026-12-23T17:25:11.114Z",
   "failedBatches": 0,
   "items": [
     {
-      "date": "2026-12-31",
-      "endDate": "",
-      "name": "罗曼城跨年好运大转盘",
-      "type": "concert",
-      "location": "",
+      "date": "2026-12-25",
+      "endDate": "2026-12-27",
+      "name": "深圳站周边售卖",
+      "type": "merch",
+      "location": "深圳大运中心游泳馆外西北侧",
       "songs": [],
-      "confidence": 0.9,
-      "reason": "原文明确提到 '12月31日'",
-      "sourceUrl": "https://m.weibo.cn/detail/Rx0l31sgr",
+      "confidence": 1,
+      "reason": "微博中明确提到周边售卖时间为12月25-27日",
+      "sourceUrl": "https://m.weibo.cn/detail/RxiZBbyz6",
       "sourceName": "汪苏泷Studio",
-      "sourcePubTs": 1797856245000,
-      "extractedAt": 1797960946066
+      "sourcePubTs": 1798027206000,
+      "extractedAt": 1798046716250
     }
   ]
 }
