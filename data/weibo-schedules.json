@@ -1,23 +1,23 @@
 {
-  "updatedAt": "2026-12-24T17:19:44.709Z",
-  "updatedAtTs": 1798132784709,
+  "updatedAt": "2026-12-25T17:15:43.529Z",
+  "updatedAtTs": 1798218943529,
   "count": 1,
-  "rawUpdatedAt": "2026-12-24T17:19:41.561Z",
+  "rawUpdatedAt": "2026-12-25T17:15:39.620Z",
   "failedBatches": 0,
   "items": [
     {
-      "date": "2027-01-22",
-      "endDate": "2027-01-24",
-      "name": "汪苏泷明日世界巡回演唱会厦门收官站",
+      "date": "2026-12-26",
+      "endDate": "",
+      "name": "明日世界巡回演唱会 深圳 站",
       "type": "concert",
-      "location": "厦门奥体中心白鹭体育场",
+      "location": "深圳",
       "songs": [],
       "confidence": 1,
-      "reason": "原文明确提到演出时间为2027年1月22-24日",
-      "sourceUrl": "https://m.weibo.cn/detail/Rxtu4waTO",
+      "reason": "微博发布于 2026-12-25，内容提到 '明日世界巡回演唱会'，且明确指出在深圳开启，因此确定日期为 2026-12-26。",
+      "sourceUrl": "https://m.weibo.cn/detail/RxDPTskfD",
       "sourceName": "汪苏泷Studio",
-      "sourcePubTs": 1798123359000,
-      "extractedAt": 1798132784709
+      "sourcePubTs": 1798218233000,
+      "extractedAt": 1798218943529
     }
   ]
 }
